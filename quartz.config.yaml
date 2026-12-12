@@ -1,0 +1,11 @@
+extends: default
+
+configuration:
+  pageTitle: jinjun221.github.io
+  baseUrl: jinjun221.github.io
+
+plugins:
+  - source: "@quartz-themes/core"
+    enabled: true
+    options:
+      theme: Things
