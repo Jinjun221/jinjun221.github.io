@@ -1,7 +1,7 @@
 extends: default
 
 configuration:
-  pageTitle: jinjun221.github.io
+  pageTitle: jun-notes
   baseUrl: jinjun221.github.io
 
 plugins:
