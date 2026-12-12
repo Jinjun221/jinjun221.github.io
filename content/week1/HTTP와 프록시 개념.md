@@ -56,13 +56,13 @@ sequenceDiagram
 프록시 -->> 클라이언트: 응답;
 ```
 
-<br/>
-
 > 프록시 서버란 인터넷 상의 여러 네트워크들에 접속할 때 중계 역할을 해주는 프로그램 또는 컴퓨터를 의미합니다.  
 > ...  
 > 프록시는 요청을 가로챈 뒤 응답을 되돌려줍니다. 이렇게 가로챈 요청을 전달하거나 하지 않거나, 수정할 수도 있습니다.
 > 
 > ["Proxy server", MDN Web Docs](https://developer.mozilla.org/ko/docs/Glossary/Proxy_server)
+
+<br/>
 
 단순하게 "A와 B 중간에서 쪽지를 전달하는 친구"라고 생각해 봅시다.
 
